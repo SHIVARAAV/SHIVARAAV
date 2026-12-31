@@ -5,24 +5,48 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SHIVARAAV PDF</title>
 <style>
-body{margin:0;height:100vh;height:100dvh;display:flex;flex-direction:column;background:#020d17;font-family:sans-serif}
-header{padding:12px;background:#003a75}
+body{margin:0;height:100vh;height:100dvh;display:flex;flex-direction:column;font-family:sans-serif;background:#020d17 url('1000061464.jpg') center/cover}
+header{padding:12px;background:rgba(0,0,0,.4)}
 button{background:#ffd700;border:0;border-radius:20px;padding:8px 18px;font-weight:bold}
-iframe{flex:1;border:0;width:100%}
-p{color:#fff;padding:16px}
+iframe{flex:1;border:2px solid rgba(255,215,0,.4);border-radius:10px;margin:10px}
+.soon{flex:1;overflow:auto;text-align:center;padding:10px}
+.soon img{width:100%;max-width:540px;border-radius:12px}
+#loader{position:fixed;inset:0;background:rgba(0,0,0,.95);display:flex;flex-direction:column;justify-content:center;align-items:center}
+#loader p{color:#ffd700;font-weight:bold;text-align:center}
+.wrap{position:relative;width:150px;height:150px}
+.spinner{position:absolute;inset:0;border:4px solid rgba(255,215,0,.1);border-top-color:#ffd700;border-radius:50%;animation:spin 1s linear infinite}
+.wrap img{position:absolute;top:15px;left:15px;width:120px;height:120px;border-radius:50%;object-fit:cover}
+@keyframes spin{to{transform:rotate(360deg)}}
 </style>
 </head>
 <body>
 <header><button onclick="history.back()">← Back</button></header>
+
+<div id="loader">
+  <div class="wrap"><div class="spinner"></div><img src="alogogg.jpeg" alt="logo"></div>
+  <p>SHIVARAAV EDUCATION LOADING...</p>
+</div>
+
 <script>
+var loader = document.getElementById('loader');
 var id = new URLSearchParams(location.search).get('id');
-if (id && /^[\w-]+$/.test(id)) {
+
+function hideLoader() {
+  setTimeout(function () { loader.style.display = 'none'; }, 1000);
+}
+
+// असली Drive ID लंबी होती है, खाली या नकली ID छोटी
+if (id && /^[\w-]{25,}$/.test(id)) {
   var f = document.createElement('iframe');
-  f.src = 'https://drive.google.com/file/d/' + id + '/preview';
   f.title = 'PDF';
+  f.onload = hideLoader;
+  f.src = 'https://drive.google.com/file/d/' + id + '/preview';
   document.body.appendChild(f);
+  setTimeout(hideLoader, 8000);
 } else {
-  document.body.insertAdjacentHTML('beforeend', '<p>PDF नहीं मिली।</p>');
+  document.body.insertAdjacentHTML('beforeend',
+    '<div class="soon"><a href="https://github.com/SHIVARAAV/SHIVARAAV/raw/refs/heads/main/shivaraav_apk.apk"><img src="coming-soon.jpg" alt="जल्द उपलब्ध होगा। SHIVARAAV App डाउनलोड करें"></a></div>');
+  hideLoader();
 }
 </script>
 </body>
