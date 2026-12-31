@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SHIVARAAV PDF</title>
+<style>
+body{margin:0;height:100vh;height:100dvh;display:flex;flex-direction:column;background:#020d17;font-family:sans-serif}
+header{padding:12px;background:#003a75}
+button{background:#ffd700;border:0;border-radius:20px;padding:8px 18px;font-weight:bold}
+iframe{flex:1;border:0;width:100%}
+p{color:#fff;padding:16px}
+</style>
+</head>
+<body>
+<header><button onclick="history.back()">← Back</button></header>
+<script>
+var id = new URLSearchParams(location.search).get('id');
+if (id && /^[\w-]+$/.test(id)) {
+  var f = document.createElement('iframe');
+  f.src = 'https://drive.google.com/file/d/' + id + '/preview';
+  f.title = 'PDF';
+  document.body.appendChild(f);
+} else {
+  document.body.insertAdjacentHTML('beforeend', '<p>PDF नहीं मिली।</p>');
+}
+</script>
+</body>
+</html>
