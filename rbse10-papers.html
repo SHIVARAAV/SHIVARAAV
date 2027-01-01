@@ -1,205 +1,81 @@
 <!DOCTYPE html>
-<html lang="hi">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>RBSE Class 10 Old Papers - SHIVARAAV</title>
-    <style>
-        :root { --gold: #FFD700; }
-        body { 
-            background-image: url('1000061464.jpg'); 
-            background-size: cover; background-attachment: fixed; background-position: center; 
-            color: white; text-align: center; margin: 0; padding: 0; font-family: 'Segoe UI', sans-serif;
-        }
-        body::before {
-            content: ""; position: fixed; top: 0; left: 0; width: 100%; height: 100%;
-            background: rgba(0, 0, 0, 0.4); z-index: -1;
-        }
-
-        /* --- SHIVARAAV LOADER SYSTEM --- */
-        #loader-overlay {
-            position: fixed; top: 0; left: 0; width: 100%; height: 100%;
-            background: rgba(0, 0, 0, 0.95); z-index: 10000;
-            display: none; flex-direction: column; justify-content: center; align-items: center;
-        }
-        .loader-wrapper { position: relative; width: 150px; height: 150px; }
-        .spinner {
-            position: absolute; top: 0; left: 0; width: 100%; height: 100%;
-            border: 4px solid rgba(255, 230, 0, 0.1); border-top: 4px solid var(--gold);
-            border-radius: 50%; animation: spin 1s linear infinite;
-        }
-        .loader-logo {
-            position: absolute; top: 15px; left: 15px; width: 120px; height: 120px;
-            border-radius: 50%; border: 2px solid var(--gold);
-            animation: pulse 1.5s infinite ease-in-out; object-fit: cover;
-        }
-        @keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
-        @keyframes pulse { 0% { transform: scale(1); opacity: 0.8; } 50% { transform: scale(1.1); opacity: 1; } 100% { transform: scale(1); opacity: 0.8; } }
-
-        /* --- ORIGINAL DESIGN STYLES --- */
-        .header-section { padding: 30px; background: rgba(0,0,0,0.4); backdrop-filter: blur(5px); border-bottom: 1px solid rgba(255,215,0,0.2); }
-        .logo { height: 90px; }
-        .nav-links { display: flex; justify-content: center; gap: 30px; margin: 20px 0; padding-bottom: 15px; }
-        .nav-links a { color: var(--gold); text-decoration: none; font-weight: bold; text-transform: uppercase; font-size: 1rem; }
-        .nav-links a:hover { color: white; }
-        .container { padding: 20px; max-width: 1200px; margin: 0 auto; }
-        .breadcrumb { font-size: 26px; font-weight: 900; color: var(--gold); margin: 20px 0; text-align: left; border-left: 6px solid var(--gold); padding-left: 15px; text-shadow: 2px 2px 10px rgba(0,0,0,1); }
-        .promo-box { background: rgba(255, 255, 255, 0.1); border: 2px dashed var(--gold); border-radius: 15px; padding: 25px; margin: 20px 0 40px 0; backdrop-filter: blur(10px); position: relative; }
-        .small-brand-logo { position: absolute; top: 35px; right: 15px; height: 40px; opacity: 0.8; }
-        .promo-text-hi { font-size: 1.1rem; font-weight: bold; margin-bottom: 10px; padding-right: 55px; line-height: 1.4; }
-        .promo-text-en { font-size: 0.9rem; color: var(--gold); margin-bottom: 20px; }
-        .btn-group { display: flex; justify-content: center; gap: 15px; flex-wrap: wrap; }
-        .yt-btn { background: #ff0000; color: white !important; text-decoration: none; padding: 10px 20px; border-radius: 30px; font-weight: bold; display: inline-flex; align-items: center; gap: 8px; border: 2px solid white; }
-        .app-btn { background: var(--gold); color: black !important; text-decoration: none; padding: 10px 20px; border-radius: 30px; font-weight: bold; display: inline-flex; align-items: center; gap: 8px; border: 2px solid white; }
-        .subject-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px; }
-        .card { background: rgba(0, 15, 25, 0.8); backdrop-filter: blur(10px); border-radius: 12px; border: 1px solid rgba(255, 215, 0, 0.3); overflow: hidden; transition: 0.3s; margin-bottom: 10px;}
-        .card-header { background: linear-gradient(45deg, #003366, #004080); color: var(--gold); padding: 12px; font-weight: bold; }
-        table { width: 100%; }
-        td { padding: 10px; border-bottom: 1px solid rgba(255,215,0,0.1); font-size: 14px; text-align: left; padding-left: 15px; }
-        
-        /* Brown Paper Button (Custom for 10th) */
-        .btn-paper { cursor: pointer; border: none; text-decoration: none; background: #5d4037; color: white; padding: 5px 15px; border-radius: 15px; font-weight: bold; font-size: 12px; transition: 0.3s; display: inline-block; }
-        .btn-paper:hover { background: white; color: black; box-shadow: 0 0 10px var(--gold); }
-    </style>
-</head>
-<body>
-
-<div id="loader-overlay">
-    <div class="loader-wrapper">
-        <div class="spinner"></div>
-        <img src="alogogg.jpeg" class="loader-logo" alt="Logo">
-    </div>
-    <p style="color: var(--gold); margin-top: 25px; font-weight: bold; letter-spacing: 1px;">LOADING RBSE 10th PAPER...</p>
+<html lang="hi"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RBSE Class 10 Old Papers 2022-2026 PDF Download | SHIVARAAV</title>
+<meta name="description" content="RBSE कक्षा 10 के पुराने बोर्ड पेपर PDF (2022-2026): गणित, विज्ञान, हिंदी, English, संस्कृत और सामाजिक विज्ञान।">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://shivaraav.github.io/rbse10-papers.html"><link rel="icon" href="alogogg.jpeg">
+<meta property="og:type" content="website"><meta property="og:title" content="RBSE Class 10 Old Papers 2022-2026 PDF Download | SHIVARAAV"><meta property="og:description" content="RBSE कक्षा 10 के पुराने बोर्ड पेपर PDF (2022-2026): गणित, विज्ञान, हिंदी, English, संस्कृत और सामाजिक विज्ञान।"><meta property="og:url" content="https://shivaraav.github.io/rbse10-papers.html"><meta property="og:image" content="https://shivaraav.github.io/alogogg.jpeg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "RBSE Class 10 Old Papers 2022-2026 PDF Download | SHIVARAAV", "description": "RBSE कक्षा 10 के पुराने बोर्ड पेपर PDF (2022-2026): गणित, विज्ञान, हिंदी, English, संस्कृत और सामाजिक विज्ञान।", "url": "https://shivaraav.github.io/rbse10-papers.html", "inLanguage": "hi", "publisher": {"@type": "EducationalOrganization", "name": "SHIVARAAV", "url": "https://shivaraav.github.io/"}}</script>
+<style>:root{--gold:#FFD700}*{box-sizing:border-box}
+body{background:#001018 url('1000061464.jpg') center/cover fixed;color:#fff;text-align:center;margin:0;font-family:'Segoe UI',sans-serif}
+#loader-overlay{position:fixed;inset:0;background:rgba(0,0,0,.95);z-index:10000;display:none;flex-direction:column;justify-content:center;align-items:center}
+.loader-wrapper{position:relative;width:150px;height:150px}.spinner{position:absolute;inset:0;border:4px solid rgba(255,215,0,.1);border-top-color:var(--gold);border-radius:50%;animation:spin 1s linear infinite}
+.loader-logo{position:absolute;top:15px;left:15px;width:120px;height:120px;border-radius:50%;border:2px solid var(--gold);object-fit:cover}@keyframes spin{to{transform:rotate(360deg)}}
+.header-section{padding:30px 10px;background:rgba(0,0,0,.4);border-bottom:1px solid rgba(255,215,0,.2)}.logo{height:90px}
+.brand{color:var(--gold);font-size:2rem;font-weight:800;margin:10px 0}.nav-links{display:flex;justify-content:center;flex-wrap:wrap;gap:30px;margin-top:20px}
+a{color:var(--gold)}.nav-links a{text-decoration:none;font-weight:bold;text-transform:uppercase}.container{padding:20px;max-width:1200px;margin:0 auto}
+h1{font-size:26px;color:var(--gold);text-align:left;border-left:6px solid var(--gold);padding-left:15px}
+.box{background:rgba(0,15,25,.85);border:1px solid rgba(255,215,0,.3);border-radius:15px;padding:22px;margin:20px 0;line-height:1.8}.promo{border:2px dashed var(--gold)}
+.yt-btn,.app-btn{display:inline-block;text-decoration:none;padding:10px 20px;border-radius:30px;font-weight:bold;margin:5px;border:2px solid #fff}.yt-btn{background:red;color:#fff}.app-btn{background:var(--gold);color:#000}
+.subject-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px}
+.card{background:rgba(0,15,25,.8);border-radius:12px;border:1px solid rgba(255,215,0,.3);overflow:hidden}.card-header{background:linear-gradient(45deg,#003366,#004080);color:var(--gold);padding:12px;margin:0;font-size:1rem}
+table{width:100%}td{padding:10px 15px;border-bottom:1px solid rgba(255,215,0,.1);font-size:14px;text-align:left}td+td{text-align:right}
+.btn-paper{cursor:pointer;border:0;background:#5d4037;color:#fff;padding:6px 15px;border-radius:15px;font-weight:bold;font-size:12px}.btn-paper:hover{background:#fff;color:#000}
+footer{padding:20px;color:#aaa;font-size:12px}.bottom-logo{display:block;width:100%;max-width:500px;margin:0 auto}</style></head><body>
+<div id="loader-overlay"><div class="loader-wrapper"><div class="spinner"></div><img src="alogogg.jpeg" class="loader-logo" alt="Shivaraav Logo"></div><p style="color:var(--gold)">SHIVARAAV EDUCATION LOADING...</p></div>
+<header class="header-section"><img src="1000061253.webp" alt="SHIVARAAV Logo" class="logo"><div class="brand">SHIVARAAV EDUCATION</div>
+<nav class="nav-links"><a href="index.html">Home</a><a href="help.html">Help</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav></header>
+<main class="container"><h1>RBSE Class 10 Old Board Papers (पुराने पेपर)</h1>
+<div class="box promo"><p>अगर आपको अच्छा और फ़्री स्टडी मटीरियल चाहिए तो SHIVARAAV ऐप डाउनलोड करें और अपना लक्ष्य हासिल करें।</p>
+<a href="https://www.youtube.com/@ShivaRaav?sub_confirmation=1" target="_blank" rel="noopener" class="yt-btn">Subscribe YouTube</a><a href="https://github.com/SHIVARAAV/SHIVARAAV/raw/refs/heads/main/shivaraav_apk.apk" download="Shivaraav_App.apk" class="app-btn">⬇️ Download SHIVARAAV App</a></div>
+<div class="subject-grid">
+<div class="card"><h2 class="card-header">MATHEMATICS (गणित)</h2><table>
+<tr><td>Board Paper 2026</td><td align="right"><button type="button" onclick="viewFile('1mrG-00rjwcL4mVDx2Osdh4-G7ppn7kJb')" class="btn-paper" aria-label="MATHEMATICS (गणित) Board Paper 2026 PDF">Download</button></td></tr>
+<tr><td>Board Paper 2025</td><td align="right"><button type="button" onclick="viewFile('15N9zWVkO5vOptuPS4BknWBvHEalVxEkl')" class="btn-paper" aria-label="MATHEMATICS (गणित) Board Paper 2025 PDF">Download</button></td></tr>
+<tr><td>Board Paper 2024</td><td align="right"><button type="button" onclick="viewFile('1VzreGwJDdXUT3GbPcvk8ps04OrdHSLA2')" class="btn-paper" aria-label="MATHEMATICS (गणित) Board Paper 2024 PDF">Download</button></td></tr>
+<tr><td>Board Paper 2023</td><td align="right"><button type="button" onclick="viewFile('1DJwNv-fotuJyjNK8VAmT2spMdrff6PWF')" class="btn-paper" aria-label="MATHEMATICS (गणित) Board Paper 2023 PDF">Download</button></td></tr>
+<tr><td>Board Paper 2022</td><td align="right"><button type="button" onclick="viewFile('1k0E81ycDQwg3-d0eJJp4kBU73rgNsCRG')" class="btn-paper" aria-label="MATHEMATICS (गणित) Board Paper 2022 PDF">Download</button></td></tr>
+</table></div>
+<div class="card"><h2 class="card-header">SCIENCE (विज्ञान)</h2><table>
+<tr><td>Board Paper 2026</td><td align="right"><button type="button" onclick="viewFile('1wp0OG2x-8aiJhzbZ2pHXOTF1GwlBvoUR')" class="btn-paper" aria-label="SCIENCE (विज्ञान) Board Paper 2026 PDF">Download</button></td></tr>
+<tr><td>Board Paper 2025</td><td align="right"><button type="button" onclick="viewFile('1dds6s3zSEmaRpfrMMe21m_7NV5PT156U')" class="btn-paper" aria-label="SCIENCE (विज्ञान) Board Paper 2025 PDF">Download</button></td></tr>
+<tr><td>Board Paper 2024</td><td align="right"><button type="button" onclick="viewFile('1LbqMD1SaPek76n7gIfSf_q9EBS6L8TXB')" class="btn-paper" aria-label="SCIENCE (विज्ञान) Board Paper 2024 PDF">Download</button></td></tr>
+<tr><td>Board Paper 2023</td><td align="right"><button type="button" onclick="viewFile('1a0UhjTqLTAheuqoNJ4KfXI2RTmcjh2eZ')" class="btn-paper" aria-label="SCIENCE (विज्ञान) Board Paper 2023 PDF">Download</button></td></tr>
+<tr><td>Board Paper 2022</td><td align="right"><button type="button" onclick="viewFile('1KUOGH_yywQJtwXGVRDYWz2q8Y7vSptXJ')" class="btn-paper" aria-label="SCIENCE (विज्ञान) Board Paper 2022 PDF">Download</button></td></tr>
+</table></div>
+<div class="card"><h2 class="card-header">SOCIAL SCIENCE (सामाजिक विज्ञान)</h2><table>
+<tr><td>Board Paper 2026</td><td align="right"><button type="button" onclick="viewFile('1a5Ybmp0iQ-Rtlo6p03vJU0aFfxCfAYhD')" class="btn-paper" aria-label="SOCIAL SCIENCE (सामाजिक विज्ञान) Board Paper 2026 PDF">Download</button></td></tr>
+</table></div>
+<div class="card"><h2 class="card-header">HINDI (हिन्दी)</h2><table>
+<tr><td>Board Paper 2026</td><td align="right"><button type="button" onclick="viewFile('1UWkIs48YOTgvpi_PQBQYMgmBe9iSJHHi')" class="btn-paper" aria-label="HINDI (हिन्दी) Board Paper 2026 PDF">Download</button></td></tr>
+<tr><td>Board Paper 2025</td><td align="right"><button type="button" onclick="viewFile('1DO8AqZUf58vyxCMgT9HXLVWJedIAxc87')" class="btn-paper" aria-label="HINDI (हिन्दी) Board Paper 2025 PDF">Download</button></td></tr>
+<tr><td>Board Paper 2024</td><td align="right"><button type="button" onclick="viewFile('113DtE0ZDuBKW4KBSJgkaSZXoh2lIopCZ')" class="btn-paper" aria-label="HINDI (हिन्दी) Board Paper 2024 PDF">Download</button></td></tr>
+<tr><td>Board Paper 2023</td><td align="right"><button type="button" onclick="viewFile('1e4ooPIwIBWtpM9M_C0s3xKHLKADJP24E')" class="btn-paper" aria-label="HINDI (हिन्दी) Board Paper 2023 PDF">Download</button></td></tr>
+<tr><td>Board Paper 2022</td><td align="right"><button type="button" onclick="viewFile('1WJZzoIfHDq3WIJomwsAG-9vGwmHd7QvZ')" class="btn-paper" aria-label="HINDI (हिन्दी) Board Paper 2022 PDF">Download</button></td></tr>
+</table></div>
+<div class="card"><h2 class="card-header">ENGLISH (अंग्रेजी)</h2><table>
+<tr><td>Board Paper 2026</td><td align="right"><button type="button" onclick="viewFile('1qPMa2FsqLVPkR0sGVOYvSFTfBWq9LgVb')" class="btn-paper" aria-label="ENGLISH (अंग्रेजी) Board Paper 2026 PDF">Download</button></td></tr>
+<tr><td>Board Paper 2025</td><td align="right"><button type="button" onclick="viewFile('1oxeyb8vBzE76Rdi2jhF1RZ_7jo8fb9be')" class="btn-paper" aria-label="ENGLISH (अंग्रेजी) Board Paper 2025 PDF">Download</button></td></tr>
+<tr><td>Board Paper 2024</td><td align="right"><button type="button" onclick="viewFile('1WN3lWYtdHzZkgxy7JVke6c-aYN0ApWOt')" class="btn-paper" aria-label="ENGLISH (अंग्रेजी) Board Paper 2024 PDF">Download</button></td></tr>
+<tr><td>Board Paper 2023</td><td align="right"><button type="button" onclick="viewFile('1GSLyHff-9WETJ4n104_jmHxH307l1h53')" class="btn-paper" aria-label="ENGLISH (अंग्रेजी) Board Paper 2023 PDF">Download</button></td></tr>
+<tr><td>Board Paper 2022</td><td align="right"><button type="button" onclick="viewFile('1HjjCadWKPAI9KBuNQkcIIx-N7n4jQq_G')" class="btn-paper" aria-label="ENGLISH (अंग्रेजी) Board Paper 2022 PDF">Download</button></td></tr>
+</table></div>
+<div class="card"><h2 class="card-header">SANSKRIT (संस्कृत)</h2><table>
+<tr><td>Board Paper 2026</td><td align="right"><button type="button" onclick="viewFile('1xDJ2wN0lEnZ-7w4oiUbTYv2-HbOH04Vh')" class="btn-paper" aria-label="SANSKRIT (संस्कृत) Board Paper 2026 PDF">Download</button></td></tr>
+<tr><td>Board Paper 2025</td><td align="right"><button type="button" onclick="viewFile('1VyLjAomcVjutEVJH5V90-Ku_XsT5ZsO6')" class="btn-paper" aria-label="SANSKRIT (संस्कृत) Board Paper 2025 PDF">Download</button></td></tr>
+<tr><td>Board Paper 2024</td><td align="right"><button type="button" onclick="viewFile('12jOgtF4q3ZnD3xeKgfXec11UscvY1quC')" class="btn-paper" aria-label="SANSKRIT (संस्कृत) Board Paper 2024 PDF">Download</button></td></tr>
+<tr><td>Board Paper 2023</td><td align="right"><button type="button" onclick="viewFile('12mrIoaVY0uUyqsot3MprEMCNiL_9nLTX')" class="btn-paper" aria-label="SANSKRIT (संस्कृत) Board Paper 2023 PDF">Download</button></td></tr>
+<tr><td>Board Paper 2022</td><td align="right"><button type="button" onclick="viewFile('1_XNcdk4CnqGjBSHBXpJQq6lgCPTBZ7tP')" class="btn-paper" aria-label="SANSKRIT (संस्कृत) Board Paper 2022 PDF">Download</button></td></tr>
+</table></div>
 </div>
-
-<div class="header-section">
-    <img src="1000061253.webp" alt="Logo" class="logo">
-    <h1 style="color:var(--gold); margin:10px 0; font-weight: 800;">SHIVARAAV EDUCATION</h1>
-    <nav class="nav-links">
-        <a href="index.html">Home</a> <a href="help.html">Help</a> <a href="about.html">About</a> <a href="contact.html">Contact</a>
-    </nav>
-</div>
-
-<div class="container">
-    <div class="breadcrumb">RBSE CLASS 10TH OLD BOARD PAPERS</div>
-
-    <div class="promo-box">
-        <img src="1000061253.webp" class="small-brand-logo" alt="logo">
-        <div class="promo-text-hi">यहाँ सिर्फ़ एक उदाहरण दिया गया है. अगर आपको सब कुछ फ़्री या सबसे सस्ता या सबसे अच्छा स्टडी मटीरियल चाहिए तो ऐप के लिंक दिए गए हैं. ऐप डाउनलोड करें और अपना लक्ष्य हासिल करें.</div>
-        <div class="promo-text-en">Download Previous Year Papers on our App. Get Success!</div>
-        <div class="btn-group">
-            <a href="https://www.youtube.com/@ShivaRaav?sub_confirmation=1" target="_blank" class="yt-btn">Subscribe YouTube</a>
-            <a href="https://github.com/SHIVARAAV/SHIVARAAV/raw/refs/heads/main/shivaraav_apk.apk" download="Shivaraav_App.apk" style="background-color: #f7e15e !important; color: #000000 !important; padding: 12px 25px; border-radius: 25px; text-decoration: none !important; font-weight: bold !important; display: inline-block; border: none !important; box-shadow: 0px 4px 6px rgba(0,0,0,0.1); margin: 5px;"><i class="fas fa-download" style="color: #000000 !important; margin-right: 8px;"></i>Download SHIVARAAV App</a>
-        </div>
-    </div>
-
-    <div class="subject-grid">
-        <div class="card"><div class="card-header">MATHEMATICS (गणित)</div>
-            <table>
-                <tr><td>Board Paper 2026</td><td align="right"><button onclick="viewFile('DRIVE_ID')" class="btn-paper">Download</button></td></tr>
-                <tr><td>Board Paper 2025</td><td align="right"><button onclick="viewFile('DRIVE_ID')" class="btn-paper">Download</button></td></tr>
-                <tr><td>Board Paper 2024</td><td align="right"><button onclick="viewFile('DRIVE_ID')" class="btn-paper">Download</button></td></tr>
-                <tr><td>Board Paper 2023</td><td align="right"><button onclick="viewFile('DRIVE_ID')" class="btn-paper">Download</button></td></tr>
-                <tr><td>Board Paper 2022</td><td align="right"><button onclick="viewFile('DRIVE_ID')" class="btn-paper">Download</button></td></tr>
-                <tr><td>Board Paper 2021</td><td align="right"><button onclick="viewFile('DRIVE_ID')" class="btn-paper">Download</button></td></tr>
-                <tr><td>Board Paper 2020</td><td align="right"><button onclick="viewFile('DRIVE_ID')" class="btn-paper">Download</button></td></tr>
-            </table>
-        </div>
-
-        <div class="card"><div class="card-header">SCIENCE (विज्ञान)</div>
-            <table>
-                <tr><td>Board Paper 2026</td><td align="right"><button onclick="viewFile('DRIVE_ID')" class="btn-paper">Download</button></td></tr>
-                <tr><td>Board Paper 2025</td><td align="right"><button onclick="viewFile('DRIVE_ID')" class="btn-paper">Download</button></td></tr>
-                <tr><td>Board Paper 2024</td><td align="right"><button onclick="viewFile('DRIVE_ID')" class="btn-paper">Download</button></td></tr>
-                <tr><td>Board Paper 2023</td><td align="right"><button onclick="viewFile('DRIVE_ID')" class="btn-paper">Download</button></td></tr>
-                <tr><td>Board Paper 2022</td><td align="right"><button onclick="viewFile('DRIVE_ID')" class="btn-paper">Download</button></td></tr>
-                <tr><td>Board Paper 2021</td><td align="right"><button onclick="viewFile('DRIVE_ID')" class="btn-paper">Download</button></td></tr>
-                <tr><td>Board Paper 2020</td><td align="right"><button onclick="viewFile('DRIVE_ID')" class="btn-paper">Download</button></td></tr>
-            </table>
-        </div>
-
-        <div class="card"><div class="card-header">SOCIAL SCIENCE (सामाजिक विज्ञान)</div>
-            <table>
-                <tr><td>Board Paper 2026</td><td align="right"><button onclick="viewFile('DRIVE_ID')" class="btn-paper">Download</button></td></tr>
-                <tr><td>Board Paper 2025</td><td align="right"><button onclick="viewFile('DRIVE_ID')" class="btn-paper">Download</button></td></tr>
-                <tr><td>Board Paper 2024</td><td align="right"><button onclick="viewFile('DRIVE_ID')" class="btn-paper">Download</button></td></tr>
-                <tr><td>Board Paper 2023</td><td align="right"><button onclick="viewFile('DRIVE_ID')" class="btn-paper">Download</button></td></tr>
-                <tr><td>Board Paper 2022</td><td align="right"><button onclick="viewFile('DRIVE_ID')" class="btn-paper">Download</button></td></tr>
-                <tr><td>Board Paper 2021</td><td align="right"><button onclick="viewFile('DRIVE_ID')" class="btn-paper">Download</button></td></tr>
-                <tr><td>Board Paper 2020</td><td align="right"><button onclick="viewFile('DRIVE_ID')" class="btn-paper">Download</button></td></tr>
-            </table>
-        </div>
-
-        <div class="card"><div class="card-header">HINDI (हिन्दी)</div>
-            <table>
-                <tr><td>Board Paper 2026</td><td align="right"><button onclick="viewFile('DRIVE_ID')" class="btn-paper">Download</button></td></tr>
-                <tr><td>Board Paper 2025</td><td align="right"><button onclick="viewFile('DRIVE_ID')" class="btn-paper">Download</button></td></tr>
-                <tr><td>Board Paper 2024</td><td align="right"><button onclick="viewFile('DRIVE_ID')" class="btn-paper">Download</button></td></tr>
-                <tr><td>Board Paper 2023</td><td align="right"><button onclick="viewFile('DRIVE_ID')" class="btn-paper">Download</button></td></tr>
-                <tr><td>Board Paper 2022</td><td align="right"><button onclick="viewFile('DRIVE_ID')" class="btn-paper">Download</button></td></tr>
-                <tr><td>Board Paper 2021</td><td align="right"><button onclick="viewFile('DRIVE_ID')" class="btn-paper">Download</button></td></tr>
-                <tr><td>Board Paper 2020</td><td align="right"><button onclick="viewFile('DRIVE_ID')" class="btn-paper">Download</button></td></tr>
-            </table>
-        </div>
-
-        <div class="card"><div class="card-header">ENGLISH (अंग्रेजी)</div>
-            <table>
-                <tr><td>Board Paper 2026</td><td align="right"><button onclick="viewFile('DRIVE_ID')" class="btn-paper">Download</button></td></tr>
-                <tr><td>Board Paper 2025</td><td align="right"><button onclick="viewFile('DRIVE_ID')" class="btn-paper">Download</button></td></tr>
-                <tr><td>Board Paper 2024</td><td align="right"><button onclick="viewFile('DRIVE_ID')" class="btn-paper">Download</button></td></tr>
-                <tr><td>Board Paper 2023</td><td align="right"><button onclick="viewFile('DRIVE_ID')" class="btn-paper">Download</button></td></tr>
-                <tr><td>Board Paper 2022</td><td align="right"><button onclick="viewFile('DRIVE_ID')" class="btn-paper">Download</button></td></tr>
-                <tr><td>Board Paper 2021</td><td align="right"><button onclick="viewFile('DRIVE_ID')" class="btn-paper">Download</button></td></tr>
-                <tr><td>Board Paper 2020</td><td align="right"><button onclick="viewFile('DRIVE_ID')" class="btn-paper">Download</button></td></tr>
-            </table>
-        </div>
-
-        <div class="card"><div class="card-header">SANSKRIT (संस्कृत)</div>
-            <table>
-                <tr><td>Board Paper 2026</td><td align="right"><button onclick="viewFile('DRIVE_ID')" class="btn-paper">Download</button></td></tr>
-                <tr><td>Board Paper 2025</td><td align="right"><button onclick="viewFile('DRIVE_ID')" class="btn-paper">Download</button></td></tr>
-                <tr><td>Board Paper 2024</td><td align="right"><button onclick="viewFile('DRIVE_ID')" class="btn-paper">Download</button></td></tr>
-                <tr><td>Board Paper 2023</td><td align="right"><button onclick="viewFile('DRIVE_ID')" class="btn-paper">Download</button></td></tr>
-                <tr><td>Board Paper 2022</td><td align="right"><button onclick="viewFile('DRIVE_ID')" class="btn-paper">Download</button></td></tr>
-                <tr><td>Board Paper 2021</td><td align="right"><button onclick="viewFile('DRIVE_ID')" class="btn-paper">Download</button></td></tr>
-                <tr><td>Board Paper 2020</td><td align="right"><button onclick="viewFile('DRIVE_ID')" class="btn-paper">Download</button></td></tr>
-            </table>
-        </div>
-    </div>
-</div>
-
-<div class="container mt-5 mb-5">
-    <div style="background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 215, 0, 0.3); border-radius: 20px; padding: 30px; backdrop-filter: blur(10px);">
-        <div style="display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 30px;">
-            <div class="text-center">
-                <img src="alogogg.jpeg" alt="SHIVARAAV" style="width: 150px; border-radius: 15px; border: 3px solid var(--gold);">
-                <p style="color: var(--gold); margin-top: 10px; font-weight: bold;">Shivaraav Educational</p>
-            </div>
-            <div style="max-width: 600px; text-align: left; border-left: 2px solid rgba(255, 215, 0, 0.1); padding-left: 30px;">
-                <h3 style="color: var(--gold); font-weight: bold;">इस सेक्शन के बारे में जानकारी</h3>
-                <p style="color: #e0e0e0; line-height: 1.8;">नमस्ते छात्रों! इस सेक्शन में RBSE 10th बोर्ड परीक्षा 2026 के लिए बेहतरीन स्टडी मटेरियल उपलब्ध कराया गया है।</p>
-            </div>
-        </div>
-    </div>
-</div>
-
-<footer style="padding: 20px; color: #888; font-size: 12px;">© 2026 SHIVARAAV | Old Papers Repository</footer>
-
+<div class="box" style="text-align:left"><h2>RBSE कक्षा 10 के पुराने पेपर कैसे हल करें?</h2>
+<p>इस पेज पर RBSE कक्षा 10 के 2022 से 2026 तक के बोर्ड पेपर विषय के अनुसार दिए गए हैं। सामाजिक विज्ञान में अभी 2026 का पेपर है।</p>
+<p>पेपर को तय समय में बिना देखे हल करें, फिर अपने उत्तर जाँचें और कमज़ोर अध्याय दोहराएँ। तैयारी के लिए <a href="rbse10-books.html">Books</a>, <a href="rbse10-notes.html">Notes</a> और <a href="rbse10-important.html">Important Questions</a> भी देखें।</p></div>
+</main>
+<footer>© 2027 SHIVARAAV | RBSE Class 10 Old Papers</footer>
+<img src="alogogg.jpeg" alt="Shivaraav Brand Logo" class="bottom-logo" loading="lazy">
 <script>
-    function viewFile(id) {
-        const loader = document.getElementById('loader-overlay');
-        loader.style.display = 'flex';
-        setTimeout(() => {
-            const driveUrl = "https://drive.google.com/file/d/" + id + "/view?usp=sharing";
-            window.open(driveUrl, '_blank');
-            loader.style.display = 'none';
-        }, 1500);
-    }
+function viewFile(id){var l=document.getElementById("loader-overlay");window.open("https://drive.google.com/file/d/"+id+"/view?usp=sharing","_blank");l.style.display="flex";setTimeout(function(){l.style.display="none";},1500);}
 </script>
-
-<div style="width: 100%; text-align: center; margin-top: 20px; padding-bottom: 10px; overflow: hidden;">
-    <img src="alogogg.jpeg" alt="Shivaraav Brand Logo" style="width: 100%; max-width: 100%; height: auto; display: block; filter: drop-shadow(0 0 15px rgba(255, 215, 0, 0.3));">
-</div>
 <script src="drive-viewer.js"></script>
-</body>
-</html>
+</body></html>
