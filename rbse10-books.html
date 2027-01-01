@@ -1,281 +1,98 @@
 <!DOCTYPE html>
-<html lang="hi">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>RBSE Class 10  Books - SHIVARAAV</title>
-    <style>
-        :root { --gold: #FFD700; }
-        body { 
-            background-image: url('1000061464.jpg'); 
-            background-size: cover; background-attachment: fixed; background-position: center; 
-            color: white; text-align: center; margin: 0; padding: 0; font-family: 'Segoe UI', sans-serif;
-        }
-        body::before {
-            content: ""; position: fixed; top: 0; left: 0; width: 100%; height: 100%;
-            background: rgba(0, 0, 0, 0.4); z-index: -1;
-        }
-
-        /* --- LOADER SYSTEM --- */
-        #loader-overlay {
-            position: fixed; top: 0; left: 0; width: 100%; height: 100%;
-            background: rgba(0, 0, 0, 0.95); z-index: 10000;
-            display: none; flex-direction: column; justify-content: center; align-items: center;
-        }
-        .loader-wrapper { position: relative; width: 150px; height: 150px; }
-        .spinner {
-            position: absolute; top: 0; left: 0; width: 100%; height: 100%;
-            border: 4px solid rgba(255, 215, 0, 0.1); border-top: 4px solid var(--gold);
-            border-radius: 50%; animation: spin 1s linear infinite;
-        }
-        .loader-logo {
-            position: absolute; top: 15px; left: 15px; width: 120px; height: 120px;
-            border-radius: 50%; border: 2px solid var(--gold);
-            animation: pulse 1.5s infinite ease-in-out; object-fit: cover;
-        }
-        @keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
-        @keyframes pulse { 0% { transform: scale(1); opacity: 0.8; } 50% { transform: scale(1.1); opacity: 1; } 100% { transform: scale(1); opacity: 0.8; } }
-
-        /* --- ORIGINAL DESIGN STYLES --- */
-        .header-section { padding: 30px; background: rgba(0,0,0,0.4); backdrop-filter: blur(5px); border-bottom: 1px solid rgba(255,215,0,0.2); }
-        .logo { height: 90px; }
-        .nav-links { display: flex; justify-content: center; gap: 30px; margin: 20px 0; padding-bottom: 15px; }
-        .nav-links a { color: var(--gold); text-decoration: none; font-weight: bold; text-transform: uppercase; font-size: 1rem; }
-        .nav-links a:hover { color: white; }
-        .container { padding: 20px; max-width: 1200px; margin: 0 auto; }
-        .breadcrumb { font-size: 26px; font-weight: 900; color: var(--gold); margin: 20px 0; text-align: left; border-left: 6px solid var(--gold); padding-left: 15px; text-shadow: 2px 2px 10px rgba(0,0,0,1); }
-        .promo-box { background: rgba(255, 255, 255, 0.1); border: 2px dashed var(--gold); border-radius: 15px; padding: 25px; margin: 20px 0 40px 0; backdrop-filter: blur(10px); position: relative; }
-        .small-brand-logo { position: absolute; top: 10px; right: 15px; height: 40px; opacity: 0.8; }
-        .promo-text-hi { font-size: 1.1rem; font-weight: bold; margin-bottom: 10px; padding-right: 40px; }
-        .promo-text-en { font-size: 0.9rem; color: var(--gold); margin-bottom: 20px; }
-        .btn-group { display: flex; justify-content: center; gap: 15px; flex-wrap: wrap; }
-        .yt-btn { background: #ff0000; color: white !important; text-decoration: none; padding: 10px 20px; border-radius: 30px; font-weight: bold; display: inline-flex; align-items: center; gap: 8px; border: 2px solid white; }
-        .app-btn { background: var(--gold); color: black !important; text-decoration: none; padding: 10px 20px; border-radius: 30px; font-weight: bold; display: inline-flex; align-items: center; gap: 8px; border: 2px solid white; }
-        .subject-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px; }
-        .card { background: rgba(0, 15, 25, 0.8); backdrop-filter: blur(10px); border-radius: 12px; border: 1px solid rgba(255, 215, 0, 0.3); overflow: hidden; transition: 0.3s; margin-bottom: 10px;}
-        .card-header { background: linear-gradient(45deg, #003366, #004080); color: var(--gold); padding: 12px; font-weight: bold; }
-        table { width: 100%; }
-        td { padding: 10px; border-bottom: 1px solid rgba(255,215,0,0.1); font-size: 14px; text-align: left; padding-left: 15px; }
-        .btn-download { cursor: pointer; border: none; text-decoration: none; background: #2e7d32; color: white; padding: 5px 15px; border-radius: 15px; font-weight: bold; font-size: 12px; transition: 0.3s; display: inline-block; }
-        .btn-download:hover { background: white; color: black; box-shadow: 0 0 10px var(--gold); }
-    </style>
-</head>
-<body>
-
-<div id="loader-overlay">
-    <div class="loader-wrapper">
-        <div class="spinner"></div>
-        <img src="alogogg.jpeg" class="loader-logo" alt="Shivaraav Logo">
-    </div>
-    <p style="color: var(--gold); margin-top: 25px; font-weight: bold; font-size: 1.2rem; letter-spacing: 1px;">SHIVARAAV EDUCATION LOADING...</p>
+<html lang="hi"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RBSE Class 10 Books PDF 2026-27: Maths, Science, Hindi | SHIVARAAV</title>
+<meta name="description" content="RBSE कक्षा 10 की किताबें PDF: गणित, विज्ञान, हिंदी, English, संस्कृत और सामाजिक विज्ञान के अध्याय अलग-अलग फ्री पढ़ें।">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://shivaraav.github.io/rbse10-books.html"><link rel="icon" href="alogogg.jpeg">
+<meta property="og:type" content="website"><meta property="og:title" content="RBSE Class 10 Books PDF 2026-27: Maths, Science, Hindi | SHIVARAAV"><meta property="og:description" content="RBSE कक्षा 10 की किताबें PDF: गणित, विज्ञान, हिंदी, English, संस्कृत और सामाजिक विज्ञान के अध्याय अलग-अलग फ्री पढ़ें।"><meta property="og:url" content="https://shivaraav.github.io/rbse10-books.html"><meta property="og:image" content="https://shivaraav.github.io/alogogg.jpeg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "RBSE Class 10 Books PDF 2026-27: Maths, Science, Hindi | SHIVARAAV", "description": "RBSE कक्षा 10 की किताबें PDF: गणित, विज्ञान, हिंदी, English, संस्कृत और सामाजिक विज्ञान के अध्याय अलग-अलग फ्री पढ़ें।", "url": "https://shivaraav.github.io/rbse10-books.html", "inLanguage": "hi", "publisher": {"@type": "EducationalOrganization", "name": "SHIVARAAV", "url": "https://shivaraav.github.io/"}}</script>
+<style>:root{--gold:#FFD700}*{box-sizing:border-box}
+body{background:#001018 url('1000061464.jpg') center/cover fixed;color:#fff;text-align:center;margin:0;font-family:'Segoe UI',sans-serif}
+#loader-overlay{position:fixed;inset:0;background:rgba(0,0,0,.95);z-index:10000;display:none;flex-direction:column;justify-content:center;align-items:center}
+.loader-wrapper{position:relative;width:150px;height:150px}.spinner{position:absolute;inset:0;border:4px solid rgba(255,215,0,.1);border-top-color:var(--gold);border-radius:50%;animation:spin 1s linear infinite}
+.loader-logo{position:absolute;top:15px;left:15px;width:120px;height:120px;border-radius:50%;border:2px solid var(--gold);object-fit:cover}@keyframes spin{to{transform:rotate(360deg)}}
+.header-section{padding:30px 10px;background:rgba(0,0,0,.4);border-bottom:1px solid rgba(255,215,0,.2)}.logo{height:90px}
+.brand{color:var(--gold);font-size:2rem;font-weight:800;margin:10px 0}.nav-links{display:flex;justify-content:center;flex-wrap:wrap;gap:30px;margin-top:20px}
+a{color:var(--gold)}.nav-links a{text-decoration:none;font-weight:bold;text-transform:uppercase}.container{padding:20px;max-width:1200px;margin:0 auto}
+h1{font-size:26px;color:var(--gold);text-align:left;border-left:6px solid var(--gold);padding-left:15px}
+.box{background:rgba(0,15,25,.85);border:1px solid rgba(255,215,0,.3);border-radius:15px;padding:22px;margin:20px 0;line-height:1.8}.promo{border:2px dashed var(--gold)}
+.yt-btn,.app-btn{display:inline-block;text-decoration:none;padding:10px 20px;border-radius:30px;font-weight:bold;margin:5px;border:2px solid #fff}.yt-btn{background:red;color:#fff}.app-btn{background:var(--gold);color:#000}
+.subject-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px}
+.card{background:rgba(0,15,25,.8);border-radius:12px;border:1px solid rgba(255,215,0,.3);overflow:hidden}.card-header{background:linear-gradient(45deg,#003366,#004080);color:var(--gold);padding:12px;margin:0;font-size:1rem}
+table{width:100%}td{padding:10px 15px;border-bottom:1px solid rgba(255,215,0,.1);font-size:14px;text-align:left}td+td{text-align:right}
+.btn-download{cursor:pointer;border:0;background:#2e7d32;color:#fff;padding:6px 15px;border-radius:15px;font-weight:bold;font-size:12px}.btn-download:hover{background:#fff;color:#000}
+footer{padding:20px;color:#aaa;font-size:12px}.bottom-logo{display:block;width:100%;max-width:500px;margin:0 auto}</style></head><body>
+<div id="loader-overlay"><div class="loader-wrapper"><div class="spinner"></div><img src="alogogg.jpeg" class="loader-logo" alt="Shivaraav Logo"></div><p style="color:var(--gold)">SHIVARAAV EDUCATION LOADING...</p></div>
+<header class="header-section"><img src="1000061253.webp" alt="SHIVARAAV Logo" class="logo"><div class="brand">SHIVARAAV EDUCATION</div>
+<nav class="nav-links"><a href="index.html">Home</a><a href="help.html">Help</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav></header>
+<main class="container"><h1>RBSE Class 10 Books PDF (कक्षा 10 की किताबें)</h1>
+<div class="box promo"><p>अगर आपको अच्छा और फ़्री स्टडी मटीरियल चाहिए तो SHIVARAAV ऐप डाउनलोड करें और अपना लक्ष्य हासिल करें।</p>
+<a href="https://www.youtube.com/@ShivaRaav?sub_confirmation=1" target="_blank" rel="noopener" class="yt-btn">Subscribe YouTube</a><a href="https://github.com/SHIVARAAV/SHIVARAAV/raw/refs/heads/main/shivaraav_apk.apk" download="Shivaraav_App.apk" class="app-btn">⬇️ Download SHIVARAAV App</a></div>
+<div class="subject-grid">
+<div class="card"><h2 class="card-header">MATHEMATICS (गणित)</h2><table>
+<tr><td>Chapter 1: वास्तविक संख्याएँ</td><td align="right"><button type="button" onclick="loadPDF('1O4Kx8ydDnAzA97Z2PwfIvb_JXgHemZ6J')" class="btn-download" aria-label="MATHEMATICS (गणित) Chapter 1: वास्तविक संख्याएँ PDF">Download</button></td></tr>
+<tr><td>Chapter 2: बहुपद</td><td align="right"><button type="button" onclick="loadPDF('1Faz_Z7jSxQXobLMuw0qm1gLjZY_mwKW7')" class="btn-download" aria-label="MATHEMATICS (गणित) Chapter 2: बहुपद PDF">Download</button></td></tr>
+<tr><td>Chapter 3: दो चर वाले रैखिक समीकरण युग्म</td><td align="right"><button type="button" onclick="loadPDF('1kFj4_3q7oydoB6MZkrLC-5y-aRx7sGSb')" class="btn-download" aria-label="MATHEMATICS (गणित) Chapter 3: दो चर वाले रैखिक समीकरण युग्म PDF">Download</button></td></tr>
+</table></div>
+<div class="card"><h2 class="card-header">SCIENCE (विज्ञान)</h2><table>
+<tr><td>Chapter 1: रासायनिक अभिक्रियाएँ एवं समीकरण</td><td align="right"><button type="button" onclick="loadPDF('1jKzt18aencS9Ig436GH0zY7e8ZpRKOgC')" class="btn-download" aria-label="SCIENCE (विज्ञान) Chapter 1: रासायनिक अभिक्रियाएँ एवं समीकरण PDF">Download</button></td></tr>
+<tr><td>Chapter 2: अम्ल, क्षारक एवं लवण</td><td align="right"><button type="button" onclick="loadPDF('1z-lwxG6Sh67UrqGABam13T-xeYCeje1a')" class="btn-download" aria-label="SCIENCE (विज्ञान) Chapter 2: अम्ल, क्षारक एवं लवण PDF">Download</button></td></tr>
+<tr><td>Chapter 3: धातु एवं अधातु</td><td align="right"><button type="button" onclick="loadPDF('15zwygoW4rFV5SxvVFdpycMZKSQrs7Jna')" class="btn-download" aria-label="SCIENCE (विज्ञान) Chapter 3: धातु एवं अधातु PDF">Download</button></td></tr>
+</table></div>
+<div class="card"><h2 class="card-header">HINDI - क्षितिज (Kshitij)</h2><table>
+<tr><td>Chapter 1</td><td align="right"><button type="button" onclick="loadPDF('106eWQ4xflbLVBT_FncGPWOggDzoDHWoa')" class="btn-download" aria-label="HINDI - क्षितिज (Kshitij) Chapter 1 PDF">Download</button></td></tr>
+<tr><td>Chapter 2</td><td align="right"><button type="button" onclick="loadPDF('11sbcXOMTrgihlBbU7RcqcX6bj2266bC7')" class="btn-download" aria-label="HINDI - क्षितिज (Kshitij) Chapter 2 PDF">Download</button></td></tr>
+<tr><td>Chapter 3</td><td align="right"><button type="button" onclick="loadPDF('1XN0PU55XMIDkdnRuFgvXqBlK3y77IhWP')" class="btn-download" aria-label="HINDI - क्षितिज (Kshitij) Chapter 3 PDF">Download</button></td></tr>
+</table></div>
+<div class="card"><h2 class="card-header">HINDI - कृतिका (Kritika)</h2><table>
+<tr><td>Chapter 1: माता का अँचल</td><td align="right"><button type="button" onclick="loadPDF('00178ej7nJpfR8iP1zgs52HTzu5w6QeO4c4')" class="btn-download" aria-label="HINDI - कृतिका (Kritika) Chapter 1: माता का अँचल PDF">Download</button></td></tr>
+<tr><td>Chapter 2: साना-साना हाथ जोड़ि</td><td align="right"><button type="button" onclick="loadPDF('1rH6k5URTXPx8h-wf4fuwzNliVw0vlE2h')" class="btn-download" aria-label="HINDI - कृतिका (Kritika) Chapter 2: साना-साना हाथ जोड़ि PDF">Download</button></td></tr>
+<tr><td>Chapter 3: मैं क्यों लिखता हूँ</td><td align="right"><button type="button" onclick="loadPDF('1Otb8t0Xs7_3ISYk9SWchpCPr74aVwZJx')" class="btn-download" aria-label="HINDI - कृतिका (Kritika) Chapter 3: मैं क्यों लिखता हूँ PDF">Download</button></td></tr>
+</table></div>
+<div class="card"><h2 class="card-header">ENGLISH - First Flight</h2><table>
+<tr><td>Chapter 1: A Letter to God</td><td align="right"><button type="button" onclick="loadPDF('1C3Vj7SDrm7VYyINdXHiFeMSQ5HF_SXbJ')" class="btn-download" aria-label="ENGLISH - First Flight Chapter 1: A Letter to God PDF">Download</button></td></tr>
+<tr><td>Chapter 2: Nelson Mandela</td><td align="right"><button type="button" onclick="loadPDF('1GAhB64enQnDuTayemJkGsgjf_hu9NJES')" class="btn-download" aria-label="ENGLISH - First Flight Chapter 2: Nelson Mandela PDF">Download</button></td></tr>
+<tr><td>Chapter 3: Two Stories about Flying</td><td align="right"><button type="button" onclick="loadPDF('1qCkopaTlUTCW6ERyDLKx8Hr0HYp1F3uC')" class="btn-download" aria-label="ENGLISH - First Flight Chapter 3: Two Stories about Flying PDF">Download</button></td></tr>
+</table></div>
+<div class="card"><h2 class="card-header">ENGLISH - Footprints Without Feet</h2><table>
+<tr><td>Chapter 1: A Triumph of Surgery</td><td align="right"><button type="button" onclick="loadPDF('1ZNImfieuJGM9o_fMgKbHVRvIptUIgoj4')" class="btn-download" aria-label="ENGLISH - Footprints Without Feet Chapter 1: A Triumph of Surgery PDF">Download</button></td></tr>
+<tr><td>Chapter 2: The Thief's Story</td><td align="right"><button type="button" onclick="loadPDF('1fHra7Q9JRvywQ-pDSJ9oF8qWq41O6cyK')" class="btn-download" aria-label="ENGLISH - Footprints Without Feet Chapter 2: The Thief's Story PDF">Download</button></td></tr>
+<tr><td>Chapter 3: The Midnight Visitor</td><td align="right"><button type="button" onclick="loadPDF('1W-roNHsIWoeAjQrueqjffWTADp1wDH-c')" class="btn-download" aria-label="ENGLISH - Footprints Without Feet Chapter 3: The Midnight Visitor PDF">Download</button></td></tr>
+</table></div>
+<div class="card"><h2 class="card-header">SANSKRIT - शेमुषी (Shemushi)</h2><table>
+<tr><td>Chapter 1</td><td align="right"><button type="button" onclick="loadPDF('1h6hvLd6fgPnrNXanzN6w8ux3gZCIZ7yE')" class="btn-download" aria-label="SANSKRIT - शेमुषी (Shemushi) Chapter 1 PDF">Download</button></td></tr>
+<tr><td>Chapter 2</td><td align="right"><button type="button" onclick="loadPDF('1-p_M9i2jVytCaOO-v8_9L2kemphM2mkG')" class="btn-download" aria-label="SANSKRIT - शेमुषी (Shemushi) Chapter 2 PDF">Download</button></td></tr>
+<tr><td>Chapter 3</td><td align="right"><button type="button" onclick="loadPDF('1rDrPF5R7xRYP6kIsPqnz0yYkcblFdEJn')" class="btn-download" aria-label="SANSKRIT - शेमुषी (Shemushi) Chapter 3 PDF">Download</button></td></tr>
+</table></div>
+<div class="card"><h2 class="card-header">SST - इतिहास (History)</h2><table>
+<tr><td>Chapter 1: यूरोप में राष्ट्रवाद</td><td align="right"><button type="button" onclick="loadPDF('11RA5NqjY7oBGSrCxiB4TtORUtHvr9GWA')" class="btn-download" aria-label="SST - इतिहास (History) Chapter 1: यूरोप में राष्ट्रवाद PDF">Download</button></td></tr>
+<tr><td>Chapter 2: भारत में राष्ट्रवाद</td><td align="right"><button type="button" onclick="loadPDF('1W3gLoxc-Z3ZJ7r0-o1kveBodvtZRJ5E2')" class="btn-download" aria-label="SST - इतिहास (History) Chapter 2: भारत में राष्ट्रवाद PDF">Download</button></td></tr>
+<tr><td>Chapter 3: भूमंडलीकृत विश्व का बनना</td><td align="right"><button type="button" onclick="loadPDF('1h54eymJnZYSxjITcJVTBxxhGDzbvpVfl')" class="btn-download" aria-label="SST - इतिहास (History) Chapter 3: भूमंडलीकृत विश्व का बनना PDF">Download</button></td></tr>
+</table></div>
+<div class="card"><h2 class="card-header">SST - भूगोल (Geography)</h2><table>
+<tr><td>Chapter 1: संसाधन एवं विकास</td><td align="right"><button type="button" onclick="loadPDF('1nI31IeUw3OjrqOxCaHKfdjFOmwq6UkNJ')" class="btn-download" aria-label="SST - भूगोल (Geography) Chapter 1: संसाधन एवं विकास PDF">Download</button></td></tr>
+<tr><td>Chapter 2: वन एवं वन्य जीव संसाधन</td><td align="right"><button type="button" onclick="loadPDF('1G2NMtbbOA5f-HAt29e2vLXd-PgcsaiDl')" class="btn-download" aria-label="SST - भूगोल (Geography) Chapter 2: वन एवं वन्य जीव संसाधन PDF">Download</button></td></tr>
+<tr><td>Chapter 3: जल संसाधन</td><td align="right"><button type="button" onclick="loadPDF('1fLDymzQhVJgaeJ3fVe7iWuhqGlhZ4JrP')" class="btn-download" aria-label="SST - भूगोल (Geography) Chapter 3: जल संसाधन PDF">Download</button></td></tr>
+</table></div>
+<div class="card"><h2 class="card-header">SST - राजनीति (Civics)</h2><table>
+<tr><td>Chapter 1: सत्ता की साझेदारी</td><td align="right"><button type="button" onclick="loadPDF('1xkIWMaC9p76uuFV-cLkQoeaJrF6e4Ilh')" class="btn-download" aria-label="SST - राजनीति (Civics) Chapter 1: सत्ता की साझेदारी PDF">Download</button></td></tr>
+<tr><td>Chapter 2: संघवाद</td><td align="right"><button type="button" onclick="loadPDF('1VFGpyYQK3746WLTtOmf4dR0kRr61wsrE')" class="btn-download" aria-label="SST - राजनीति (Civics) Chapter 2: संघवाद PDF">Download</button></td></tr>
+<tr><td>Chapter 3: जाति, धर्म और लैंगिक मसले</td><td align="right"><button type="button" onclick="loadPDF('11jyISIEZAoDr_qe66JIY9Sh7vSv7HwCO')" class="btn-download" aria-label="SST - राजनीति (Civics) Chapter 3: जाति, धर्म और लैंगिक मसले PDF">Download</button></td></tr>
+</table></div>
+<div class="card"><h2 class="card-header">SST - अर्थशास्त्र (Economics)</h2><table>
+<tr><td>Chapter 1: विकास</td><td align="right"><button type="button" onclick="loadPDF('1kzZW4quLASly6TswUBcV1Zg7We0KoDcU')" class="btn-download" aria-label="SST - अर्थशास्त्र (Economics) Chapter 1: विकास PDF">Download</button></td></tr>
+<tr><td>Chapter 2: भारतीय अर्थव्यवस्था के क्षेत्रक</td><td align="right"><button type="button" onclick="loadPDF('1DN0cGMu7kPQvfObDfHKqTN6B3-UltajR')" class="btn-download" aria-label="SST - अर्थशास्त्र (Economics) Chapter 2: भारतीय अर्थव्यवस्था के क्षेत्रक PDF">Download</button></td></tr>
+<tr><td>Chapter 3: मुद्रा और साख</td><td align="right"><button type="button" onclick="loadPDF('1MYD1jJ3cJ14Lbqkvl-JgpJ9txdZoJ3e5')" class="btn-download" aria-label="SST - अर्थशास्त्र (Economics) Chapter 3: मुद्रा और साख PDF">Download</button></td></tr>
+</table></div>
 </div>
-
-<div class="header-section">
-    <img src="1000061253.webp" alt="Logo" class="logo">
-    <h1 style="color:var(--gold); margin:10px 0; font-weight: 800;">SHIVARAAV EDUCATION</h1>
-    <nav class="nav-links">
-        <a href="index.html">Home</a> <a href="help.html">Help</a> <a href="about.html">About</a> <a href="contact.html">Contact</a>
-    </nav>
-</div>
-
-<div class="container">
-    <div class="breadcrumb">RBSE CLASS 10TH OLD BOOKS (E-BOOKS)</div>
-
-    <div class="promo-box">
-        <img src="1000061253.webp" class="small-brand-logo" alt="logo">
-        <div class="promo-text-hi">यहाँ सिर्फ़ एक उदाहरण दिया गया है. अगर आपको सब कुछ फ़्री या सबसे सस्ता या सबसे अच्छा स्टडी मटीरियल चाहिए तो ऐप के लिंक दिए गए हैं. ऐप डाउनलोड करें और अपना लक्ष्य हासिल करें.</div>
-        <div class="promo-text-en">Get the best study material on our App. Download now!</div>
-        
-        <div class="btn-group">
-            <a href="https://www.youtube.com/@ShivaRaav?sub_confirmation=1" target="_blank" class="yt-btn">Subscribe YouTube</a>
-            <a href="https://github.com/SHIVARAAV/SHIVARAAV/raw/refs/heads/main/shivaraav_apk.apk" download="Shivaraav_App.apk" style="background-color: #f7e15e !important; color: #000000 !important; padding: 12px 25px; border-radius: 25px; text-decoration: none !important; font-weight: bold !important; display: inline-block; border: none !important; box-shadow: 0px 4px 6px rgba(0,0,0,0.1); margin: 5px;"><i class="fas fa-download" style="color: #000000 !important; margin-right: 8px;"></i>Download SHIVARAAV App</a>
-        </div>
-    </div>
-
-    <div class="subject-grid">
-        <div class="card"><div class="card-header">MATHEMATICS (गणित)</div>
-            <table>
-                <tr><td>Chapter 1 </td><td align="right"><button onclick="loadPDF('1d3DHaEiavRZY41N6eRfzTzWViDNTUnV0')" class="btn-download">Download</button></td></tr>
-                <tr><td>Chapter 2 </td><td align="right"><button onclick="loadPDF('1NG9WRqLDv36MQ61OVE34WuVcvWmVtngE')" class="btn-download">Download</button></td></tr>
-                <tr><td>Chapter 3 </td><td align="right"><button onclick="loadPDF('1IPbLl7rG0yxITFu65rea4xoH1gT-ZRzb')" class="btn-download">Download</button></td></tr>
-                <tr><td>Chapter 4 </td><td align="right"><button onclick="loadPDF('1WA3ug6_lmhxUSZC2D_vQsHfS9zxm5lyF')" class="btn-download">Download</button></td></tr>
-                <tr><td>Chapter 5 </td><td align="right"><button onclick="loadPDF('1dFVEUFACabODIg1_hy3s9p5tOcbfkLYO')" class="btn-download">Download</button></td></tr>
-                <tr><td>Chapter 6 </td><td align="right"><button onclick="loadPDF('1dFVEUFACabODIg1_hy3s9p5tOcbfkLYO')" class="btn-download">Download</button></td></tr>
-                <tr><td>Chapter 7 </td><td align="right"><button onclick="loadPDF('1rj4mpMlMP4XoQVhsxr_HmMGWDJeJsA8U')" class="btn-download">Download</button></td></tr>
-                <tr><td>Chapter 8 </td><td align="right"><button onclick="loadPDF('1MddaMytHunAynzv_6RO1glM3-Vv_xPIY')" class="btn-download">Download</button></td></tr>
-                <tr><td>Chapter 9 </td><td align="right"><button onclick="loadPDF('1Zf8mHTBWuFUmu5ZQhubRGwu08SmkjzJQ')" class="btn-download">Download</button></td></tr>
-                <tr><td>Chapter 10 </td><td align="right"><button onclick="loadPDF('1Eyj-OmcBvgXq8t7PMnuS7aNPZNI2en4r')" class="btn-download">Download</button></td></tr>
-                <tr><td>Chapter 11 </td><td align="right"><button onclick="loadPDF('1s0hiNiInhl_r868YYdADCOOaiCJX8k97')" class="btn-download">Download</button></td></tr>
-                <tr><td>Chapter 12 </td><td align="right"><button onclick="loadPDF('1nOaDc051gXME2WZ0TEq3ZPWlh6aCCSuM')" class="btn-download">Download</button></td></tr>
-                <tr><td>Chapter 13 </td><td align="right"><button onclick="loadPDF('1YnOMjjl_8s9PKqu8499HUx7nqvwWwq7i')" class="btn-download">Download</button></td></tr>
-                <tr><td>Chapter 14 </td><td align="right"><button onclick="loadPDF('1UPBelUFSyd7cxJI0MYtGa7KNhgI1GblX')" class="btn-download">Download</button></td></tr>
-                <tr><td>All Answers </td><td align="right"><button onclick="loadPDF('19x1AMKfpSAtkBEv6Yeb_kP1Gkf3-vBrQ')" class="btn-download">Download</button></td></tr>
-            </table>
-        </div>
-
-        <div class="card"><div class="card-header">SCIENCE (विज्ञान)</div>
-            <table>
-                <tr><td>Chapter 1: </td><td align="right"><button onclick="loadPDF('16nKlpOwXG8feb7UNKjxNefz0xx-NEhUO')" class="btn-download">Download</button></td></tr>
-                <tr><td>Chapter 2: </td><td align="right"><button onclick="loadPDF('1aOvh-cG86g7AilA0hK5o07t1Cw9')" class="btn-download">Download</button></td></tr>
-                <tr><td>Chapter 3: </td><td align="right"><button onclick="loadPDF('1m7vAYKlvGA5F1P4cys6GAr0KnokR8Jfx')" class="btn-download">Download</button></td></tr>
-                <tr><td>Chapter 4: </td><td align="right"><button onclick="loadPDF('1nnMKSbAB-VY4hWTL8iokMEqs-DZU0-SM')" class="btn-download">Download</button></td></tr>
-                <tr><td>Chapter 5: </td><td align="right"><button onclick="loadPDF('1D6uQ2DD6Oyv75l13Q2ga6T7MYAxuII1E')" class="btn-download">Download</button></td></tr>
-                <tr><td>Chapter 6: </td><td align="right"><button onclick="loadPDF('15rwBDDRAuQO4nOhnLG_iTnA-coA4bfUw')" class="btn-download">Download</button></td></tr>
-                <tr><td>Chapter 7: </td><td align="right"><button onclick="loadPDF('121PmvsxbzDh1gzwmLrd8bqynDu8WRJB5')" class="btn-download">Download</button></td></tr>
-                <tr><td>Chapter 8: </td><td align="right"><button onclick="loadPDF('1fs_3o1uPbLbgqqwuA-0iDONkzJcVnla5')" class="btn-download">Download</button></td></tr>
-                <tr><td>Chapter 9: </td><td align="right"><button onclick="loadPDF('1MZG68thzD-ZfwUcM2c7sU_PYyYwrlJAT')" class="btn-download">Download</button></td></tr>
-                <tr><td>Chapter 10: </td><td align="right"><button onclick="loadPDF('/1BOj3OayBrrSxfXHSeKLq8jo6Nx3j0y0J')" class="btn-download">Download</button></td></tr>
-                <tr><td>Chapter 11 </td><td align="right"><button onclick="loadPDF('1em-PuAP8bhrDJYqjPHrzLolYEJ7Kmyg_')" class="btn-download">Download</button></td></tr>
-                <tr><td>Chapter 12:</td><td align="right"><button onclick="loadPDF('1OwVO0qg0kIMRLROvH4NdKow8l6iqWTi8')" class="btn-download">Download</button></td></tr>
-                <tr><td>Chapter 13:</td><td align="right"><button onclick="loadPDF('1hTD1-vt2H8quHltuM3YWgHNqDOtoyAQH')" class="btn-download">Download</button></td></tr>
-            </table>
-        </div>
-
-        <div class="card"><div class="card-header">HINDI - क्षितिज (Kshitij)</div>
-            <table>
-                <tr><td>Chapter 1 </td><td align="right"><button onclick="loadPDF('1RJQgL0ZtzyyGx8FOYVXeqkdUf_n-9eNI')" class="btn-download">Download</button></td></tr>
-                <tr><td>Chapter 2  </td><td align="right"><button onclick="loadPDF('1RJQgL0ZtzyyGx8FOYVXeqkdUf_n-9eNI')" class="btn-download">Download</button></td></tr>
-                <tr><td>Chapter 3 </td><td align="right"><button onclick="loadPDF('1RJQgL0ZtzyyGx8FOYVXeqkdUf_n-9eNI')" class="btn-download">Download</button></td></tr>
-                <tr><td>Chapter 4  </td><td align="right"><button onclick="loadPDF('1RJQgL0ZtzyyGx8FOYVXeqkdUf_n-9eNI')" class="btn-download">Download</button></td></tr>
-                <tr><td>Chapter 5  </td><td align="right"><button onclick="loadPDF('1RJQgL0ZtzyyGx8FOYVXeqkdUf_n-9eNI')" class="btn-download">Download</button></td></tr>
-                <tr><td>Chapter 6  </td><td align="right"><button onclick="loadPDF('1RJQgL0ZtzyyGx8FOYVXeqkdUf_n-9eNI')" class="btn-download">Download</button></td></tr>
-                <tr><td>Chapter 7  </td><td align="right"><button onclick="loadPDF('1RJQgL0ZtzyyGx8FOYVXeqkdUf_n-9eNI')" class="btn-download">Download</button></td></tr>
-                <tr><td>Chapter 8  </td><td align="right"><button onclick="loadPDF('1RJQgL0ZtzyyGx8FOYVXeqkdUf_n-9eNI')" class="btn-download">Download</button></td></tr>
-                <tr><td>Chapter 9  </td><td align="right"><button onclick="loadPDF('1RJQgL0ZtzyyGx8FOYVXeqkdUf_n-9eNI')" class="btn-download">Download</button></td></tr>
-                <tr><td>Chapter 10  </td><td align="right"><button onclick="loadPDF('1RJQgL0ZtzyyGx8FOYVXeqkdUf_n-9eNI')" class="btn-download">Download</button></td></tr>
-                <tr><td>Chapter 11 </td><td align="right"><button onclick="loadPDF('1RJQgL0ZtzyyGx8FOYVXeqkdUf_n-9eNI')" class="btn-download">Download</button></td></tr>
-                <tr><td>Chapter 12 </td><td align="right"><button onclick="loadPDF('1RJQgL0ZtzyyGx8FOYVXeqkdUf_n-9eNI')" class="btn-download">Download</button></td></tr>
-                <tr><td>Chapter 13 </td><td align="right"><button onclick="loadPDF('1RJQgL0ZtzyyGx8FOYVXeqkdUf_n-9eNI')" class="btn-download">Download</button></td></tr>
-                <tr><td>Chapter 14 </td><td align="right"><button onclick="loadPDF('1RJQgL0ZtzyyGx8FOYVXeqkdUf_n-9eNI')" class="btn-download">Download</button></td></tr>
-            </table>
-        </div>
-
-        <div class="card"><div class="card-header">HINDI - कृतिका (Kritika)</div>
-            <table>
-                <tr><td>Chapter 1: माता का अँचल</td><td align="right"><button onclick="loadPDF('1RJQgL0ZtzyyGx8FOYVXeqkdUf_n-9eNI')" class="btn-download">Download</button></td></tr>
-                <tr><td>Chapter 2: साना-साना हाथ जोड़ि</td><td align="right"><button onclick="loadPDF('1RJQgL0ZtzyyGx8FOYVXeqkdUf_n-9eNI')" class="btn-download">Download</button></td></tr>
-                <tr><td>Chapter 2: साना-साना हाथ जोड़ि</td><td align="right"><button onclick="loadPDF('1RJQgL0ZtzyyGx8FOYVXeqkdUf_n-9eNI')" class="btn-download">Download</button></td></tr>
-                <tr><td>Chapter 2: साना-साना हाथ जोड़ि</td><td align="right"><button onclick="loadPDF('1RJQgL0ZtzyyGx8FOYVXeqkdUf_n-9eNI')" class="btn-download">Download</button></td></tr>
-            </table>
-        </div>
-
-        <div class="card"><div class="card-header">ENGLISH - First Flight</div>
-            <table>
-                <tr><td>Chapter 1: A Letter to God</td><td align="right"><button onclick="loadPDF('1RJQgL0ZtzyyGx8FOYVXeqkdUf_n-9eNI')" class="btn-download">Download</button></td></tr>
-                <tr><td>Chapter 2: Nelson Mandela</td><td align="right"><button onclick="loadPDF('1RJQgL0ZtzyyGx8FOYVXeqkdUf_n-9eNI')" class="btn-download">Download</button></td></tr>
-                <tr><td>Chapter 2: Nelson Mandela</td><td align="right"><button onclick="loadPDF('1RJQgL0ZtzyyGx8FOYVXeqkdUf_n-9eNI')" class="btn-download">Download</button></td></tr>
-                <tr><td>Chapter 2: Nelson Mandela</td><td align="right"><button onclick="loadPDF('1RJQgL0ZtzyyGx8FOYVXeqkdUf_n-9eNI')" class="btn-download">Download</button></td></tr>
-                <tr><td>Chapter 2: Nelson Mandela</td><td align="right"><button onclick="loadPDF('1RJQgL0ZtzyyGx8FOYVXeqkdUf_n-9eNI')" class="btn-download">Download</button></td></tr>
-                <tr><td>Chapter 2: Nelson Mandela</td><td align="right"><button onclick="loadPDF('1RJQgL0ZtzyyGx8FOYVXeqkdUf_n-9eNI')" class="btn-download">Download</button></td></tr>
-                <tr><td>Chapter 2: Nelson Mandela</td><td align="right"><button onclick="loadPDF('1RJQgL0ZtzyyGx8FOYVXeqkdUf_n-9eNI')" class="btn-download">Download</button></td></tr>
-                <tr><td>Chapter 2: Nelson Mandela</td><td align="right"><button onclick="loadPDF('1RJQgL0ZtzyyGx8FOYVXeqkdUf_n-9eNI')" class="btn-download">Download</button></td></tr>
-                <tr><td>Chapter 2: Nelson Mandela</td><td align="right"><button onclick="loadPDF('1RJQgL0ZtzyyGx8FOYVXeqkdUf_n-9eNI')" class="btn-download">Download</button></td></tr>
-                <tr><td>Chapter 2: Nelson Mandela</td><td align="right"><button onclick="loadPDF('1RJQgL0ZtzyyGx8FOYVXeqkdUf_n-9eNI')" class="btn-download">Download</button></td></tr>
-                <tr><td>Chapter 2: Nelson Mandela</td><td align="right"><button onclick="loadPDF('1RJQgL0ZtzyyGx8FOYVXeqkdUf_n-9eNI')" class="btn-download">Download</button></td></tr>
-            </table>
-        </div>
-
-        <div class="card"><div class="card-header">ENGLISH - FOOTPRINTS WITHOUT FEET</div>
-            <table>
-                <tr><td>Ch 1: A Triumph of surgery</td><td align="right"><button onclick="loadPDF('1RJQgL0ZtzyyGx8FOYVXeqkdUf_n-9eNI')" class="btn-download">Download</button></td></tr>
-                <tr><td>Ch 2: The Thiefs Story</td><td align="right"><button onclick="loadPDF('1RJQgL0ZtzyyGx8FOYVXeqkdUf_n-9eNI')" class="btn-download">Download</button></td></tr>
-                <tr><td>Ch 2: The Thiefs Story</td><td align="right"><button onclick="loadPDF('1RJQgL0ZtzyyGx8FOYVXeqkdUf_n-9eNI')" class="btn-download">Download</button></td></tr>
-                <tr><td>Ch 2: The Thiefs Story</td><td align="right"><button onclick="loadPDF('1RJQgL0ZtzyyGx8FOYVXeqkdUf_n-9eNI')" class="btn-download">Download</button></td></tr>
-                <tr><td>Ch 2: The Thiefs Story</td><td align="right"><button onclick="loadPDF('1RJQgL0ZtzyyGx8FOYVXeqkdUf_n-9eNI')" class="btn-download">Download</button></td></tr>
-                <tr><td>Ch 2: The Thiefs Story</td><td align="right"><button onclick="loadPDF('1RJQgL0ZtzyyGx8FOYVXeqkdUf_n-9eNI')" class="btn-download">Download</button></td></tr>
-                <tr><td>Ch 2: The Thiefs Story</td><td align="right"><button onclick="loadPDF('1RJQgL0ZtzyyGx8FOYVXeqkdUf_n-9eNI')" class="btn-download">Download</button></td></tr>
-                <tr><td>Ch 2: The Thiefs Story</td><td align="right"><button onclick="loadPDF('1RJQgL0ZtzyyGx8FOYVXeqkdUf_n-9eNI')" class="btn-download">Download</button></td></tr>
-                <tr><td>Ch 2: The Thiefs Story</td><td align="right"><button onclick="loadPDF('1RJQgL0ZtzyyGx8FOYVXeqkdUf_n-9eNI')" class="btn-download">Download</button></td></tr>
-            </table>
-        </div>
-
-        <div class="card"><div class="card-header">SANSKRIT - शेमुषी (Shemushi)</div>
-            <table>
-                <tr><td>Chapter 1 </td><td align="right"><button onclick="loadPDF('1RJQgL0ZtzyyGx8FOYVXeqkdUf_n-9eNI')" class="btn-download">Download</button></td></tr>
-                <tr><td>Chapter 2  </td><td align="right"><button onclick="loadPDF('1RJQgL0ZtzyyGx8FOYVXeqkdUf_n-9eNI')" class="btn-download">Download</button></td></tr>
-                <tr><td>Chapter 3  </td><td align="right"><button onclick="loadPDF('1RJQgL0ZtzyyGx8FOYVXeqkdUf_n-9eNI')" class="btn-download">Download</button></td></tr>
-                <tr><td>Chapter 4  </td><td align="right"><button onclick="loadPDF('1RJQgL0ZtzyyGx8FOYVXeqkdUf_n-9eNI')" class="btn-download">Download</button></td></tr>
-                <tr><td>Chapter 5 </td><td align="right"><button onclick="loadPDF('1RJQgL0ZtzyyGx8FOYVXeqkdUf_n-9eNI')" class="btn-download">Download</button></td></tr>
-                <tr><td>Chapter 6  </td><td align="right"><button onclick="loadPDF('1RJQgL0ZtzyyGx8FOYVXeqkdUf_n-9eNI')" class="btn-download">Download</button></td></tr>
-                <tr><td>Chapter 7  </td><td align="right"><button onclick="loadPDF('1RJQgL0ZtzyyGx8FOYVXeqkdUf_n-9eNI')" class="btn-download">Download</button></td></tr>
-                <tr><td>Chapter 8  </td><td align="right"><button onclick="loadPDF('1RJQgL0ZtzyyGx8FOYVXeqkdUf_n-9eNI')" class="btn-download">Download</button></td></tr>
-                <tr><td>Chapter 9  </td><td align="right"><button onclick="loadPDF('1RJQgL0ZtzyyGx8FOYVXeqkdUf_n-9eNI')" class="btn-download">Download</button></td></tr>
-                <tr><td>Chapter 10  </td><td align="right"><button onclick="loadPDF('1RJQgL0ZtzyyGx8FOYVXeqkdUf_n-9eNI')" class="btn-download">Download</button></td></tr>
-                
-            </table>
-        </div>
-
-        <div class="card"><div class="card-header">SST - इतिहास (History)</div>
-            <table>
-                <tr><td>Chapter 1: यूरोप में राष्ट्रवाद</td><td align="right"><button onclick="loadPDF('1RJQgL0ZtzyyGx8FOYVXeqkdUf_n-9eNI')" class="btn-download">Download</button></td></tr>
-                <tr><td>Chapter 2: भारत में राष्ट्रवाद</td><td align="right"><button onclick="loadPDF('1RJQgL0ZtzyyGx8FOYVXeqkdUf_n-9eNI')" class="btn-download">Download</button></td></tr>
-            </table>
-        </div>
-
-        <div class="card"><div class="card-header">SST - भूगोल (Geography)</div>
-            <table>
-                 <tr><td>Chapter 1  </td><td align="right"><button onclick="loadPDF('1RJQgL0ZtzyyGx8FOYVXeqkdUf_n-9eNI')" class="btn-download">Download</button></td></tr>
-                <tr><td>Chapter 2  </td><td align="right"><button onclick="loadPDF('1RJQgL0ZtzyyGx8FOYVXeqkdUf_n-9eNI')" class="btn-download">Download</button></td></tr>
-                <tr><td>Chapter 3  </td><td align="right"><button onclick="loadPDF('1RJQgL0ZtzyyGx8FOYVXeqkdUf_n-9eNI')" class="btn-download">Download</button></td></tr>
-                <tr><td>Chapter 4  </td><td align="right"><button onclick="loadPDF('1RJQgL0ZtzyyGx8FOYVXeqkdUf_n-9eNI')" class="btn-download">Download</button></td></tr>
-                <tr><td>Chapter 5  </td><td align="right"><button onclick="loadPDF('1RJQgL0ZtzyyGx8FOYVXeqkdUf_n-9eNI')" class="btn-download">Download</button></td></tr>
-                <tr><td>Chapter 6  </td><td align="right"><button onclick="loadPDF('1RJQgL0ZtzyyGx8FOYVXeqkdUf_n-9eNI')" class="btn-download">Download</button></td></tr>
-                <tr><td>Chapter 7  </td><td align="right"><button onclick="loadPDF('1RJQgL0ZtzyyGx8FOYVXeqkdUf_n-9eNI')" class="btn-download">Download</button></td></tr>
-            </table>
-        </div>
-
-        <div class="card"><div class="card-header">SST - राजनीति (Civics)</div>
-            <table>
-                <tr><td>Chapter 1: सत्ता की साझेदारी</td><td align="right"><button onclick="loadPDF('1RJQgL0ZtzyyGx8FOYVXeqkdUf_n-9eNI')" class="btn-download">Download</button></td></tr>
-                <tr><td>Chapter 2: संघवाद</td><td align="right"><button onclick="loadPDF('1RJQgL0ZtzyyGx8FOYVXeqkdUf_n-9eNI')" class="btn-download">Download</button></td></tr>
-            </table>
-        </div>
-
-        <div class="card"><div class="card-header">SST - अर्थशास्त्र (Economics)</div>
-            <table>
-                <tr><td>Chapter 1: विकास</td><td align="right"><button onclick="loadPDF('1RJQgL0ZtzyyGx8FOYVXeqkdUf_n-9eNI')" class="btn-download">Download</button></td></tr>
-                <tr><td>Chapter 2: भारतीय अर्थव्यवस्था</td><td align="right"><button onclick="loadPDF('1RJQgL0ZtzyyGx8FOYVXeqkdUf_n-9eNI')" class="btn-download">Download</button></td></tr>
-            </table>
-        </div>
-
-    </div>
-</div>
-
-<div class="container mt-5 mb-5">
-    <div style="background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 215, 0, 0.3); border-radius: 20px; padding: 30px; backdrop-filter: blur(10px);">
-        <div style="display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 30px;">
-            <div class="text-center">
-                <img src="alogogg.jpeg" alt="SHIVARAAV EDUCATIONAL" style="width: 150px; border-radius: 15px; border: 3px solid var(--gold); box-shadow: 0 0 20px rgba(255, 215, 0, 0.2);">
-                <p style="color: var(--gold); margin-top: 10px; font-weight: bold; font-size: 0.9rem;">Shivaraav Educational</p>
-            </div>
-            <div style="max-width: 600px; text-align: left; border-left: 2px solid rgba(255, 215, 0, 0.1); padding-left: 30px;">
-                <h3 style="color: var(--gold); font-weight: bold; margin-bottom: 15px;">इस सेक्शन के बारे में जानकारी</h3>
-                <div style="color: #e0e0e0; line-height: 1.8; font-size: 1rem;">
-                    <p>नमस्ते छात्रों! इस सेक्शन में जो भी स्टडी मटेरियल दिया गया है, उसे हमने आपकी बोर्ड परीक्षा 2026 की ज़रूरतों को ध्यान में रखकर तैयार किया है।</p>
-                    <p><strong>विशेषताएँ:</strong> इसमें हमने न केवल महत्वपूर्ण विषयों को कवर किया है, बल्कि उन कठिन सवालों को भी सरल भाषा में समझाया है।</p>
-                </div>
-            </div>
-        </div>
-    </div>
-</div>
-
-<footer style="padding: 20px; color: #888; font-size: 12px;">© 2026 SHIVARAAV | Old Books Section</footer>
-
+<div class="box" style="text-align:left"><h2>RBSE कक्षा 10 की किताबें कैसे पढ़ें?</h2>
+<p>इस पेज पर RBSE कक्षा 10 के गणित, विज्ञान, हिंदी (क्षितिज, कृतिका), English (First Flight, Footprints Without Feet), संस्कृत (शेमुषी) और सामाजिक विज्ञान के अध्याय PDF में दिए गए हैं। अपने विषय के अध्याय के सामने Download दबाएँ।</p>
+<p>पहले पूरा अध्याय पढ़ें, फिर सूत्र, परिभाषाएँ और तारीखें कॉपी में लिखें। उसके बाद अध्याय के प्रश्न बिना देखे हल करें और गलत प्रश्न दोबारा करें।</p></div>
+</main>
+<footer>© 2027 SHIVARAAV | RBSE Class 10 Books</footer>
+<img src="alogogg.jpeg" alt="Shivaraav Brand Logo" class="bottom-logo" loading="lazy">
 <script>
-    function loadPDF(id) {
-        const loader = document.getElementById('loader-overlay');
-        loader.style.display = 'flex';
-        setTimeout(() => {
-            const driveUrl = "https://drive.google.com/file/d/" + id + "/view?usp=sharing";
-            window.open(driveUrl, '_blank');
-            loader.style.display = 'none';
-        }, 1500);
-    }
+function loadPDF(id){var l=document.getElementById("loader-overlay");window.open("https://drive.google.com/file/d/"+id+"/view?usp=sharing","_blank");l.style.display="flex";setTimeout(function(){l.style.display="none";},1500);}
 </script>
-
-<div style="width: 100%; text-align: center; margin-top: 20px; padding-bottom: 10px; overflow: hidden;">
-    <img src="alogogg.jpeg" alt="Shivaraav Brand Logo" style="width: 100%; max-width: 100%; height: auto; display: block; filter: drop-shadow(0 0 15px rgba(255, 215, 0, 0.3));">
-</div>
 <script src="drive-viewer.js"></script>
-</body>
-</html>
+</body></html>
